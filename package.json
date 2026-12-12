@@ -5,10 +5,6 @@
   "type": "module",
   "main": "./dist/index.js",
   "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
-    },
     "./tui": {
       "types": "./dist/tui.d.ts",
       "default": "./dist/tui.js"
